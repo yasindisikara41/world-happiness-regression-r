@@ -1,0 +1,5 @@
+"model","cv_rmse","cv_r2"
+"Temel + gelir x destek",0.513,0.786
+"Temel + gelir karesi",0.533,0.769
+"Temel (4 değişken)",0.55,0.754
+"Tam (6 değişken)",0.552,0.753

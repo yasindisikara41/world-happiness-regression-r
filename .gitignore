@@ -1,0 +1,15 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+Rplots.pdf
+
+# Şifre ve anahtarlar
+.Renviron
+.env
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini

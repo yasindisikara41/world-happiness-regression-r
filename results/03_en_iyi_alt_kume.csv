@@ -1,0 +1,8 @@
+"degisken_sayisi","duz_r2","cp","bic","degiskenler"
+1,0.6108,70.11,-94.48,"gdp"
+2,0.6905,34.95,-115.79,"gdp + freedom"
+3,0.7245,20.62,-124.83,"gdp + social + freedom"
+4,0.7503,10.18,-131.9,"social + health + freedom + gdp_social"
+5,0.7653,4.64,-135.01,"gdp + social + health + freedom + gdp_social"
+6,0.7641,6.15,-130.84,"gdp + social + health + freedom + corruption + gdp_social"
+7,0.7622,8,-126.31,"gdp + social + health + freedom + generosity + corruption + gdp_social"

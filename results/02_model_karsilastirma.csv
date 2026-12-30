@@ -1,0 +1,5 @@
+"model","aic","bic","duz_r2"
+"Temel + gelir x destek",182.444,201.283,0.765
+"Temel + gelir karesi",190.58,209.419,0.747
+"Temel (4 değişken)",192.283,208.431,0.741
+"Tam (6 değişken)",195.439,216.97,0.738
